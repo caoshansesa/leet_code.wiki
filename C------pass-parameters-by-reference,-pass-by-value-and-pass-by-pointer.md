@@ -1,5 +1,5 @@
-# 
-Here is a very interesting point for passing by reference
+# Pass parameters to functions
+Here is a very interesting point for passing by reference, SO what is the difference if we pass by value, pass by reference and pass by pointer
 ``` cpp
 class Solution {
 public:
@@ -17,3 +17,5 @@ public:
 };
 
 ```
+
+## Pass by value
