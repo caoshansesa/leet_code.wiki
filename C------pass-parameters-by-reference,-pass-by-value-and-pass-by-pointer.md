@@ -19,3 +19,16 @@ public:
 ```
 
 ## Pass by value
+This is pass by value, the value of b_1 will be passed to Func A, and with in Func A, a new variable will be created as b, which take the same size, but different memory location, this could be a potential waste of memory.
+``` c++
+    void A(int b)
+   {
+     // process b;
+   }
+    
+    void main()
+   {
+      int b_1;
+      A(b_1);
+   }
+```
