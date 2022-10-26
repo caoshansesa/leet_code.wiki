@@ -32,3 +32,33 @@ This is pass by value, the value of b_1 will be passed to Func A, and with in Fu
       A(b_1);
    }
 ```
+
+## Pass by reference
+This is pass by reference, the reference of b_1 will be passed to Func A, and with in Func A, no new variable b will be created, it will use the same reference of the b_1 of main function.
+``` c++
+    void A(int& b)
+   {
+     // process b;
+   }
+    
+    void main()
+   {
+      int b_1;
+      A(&&b_1);
+   }
+```
+
+## Pass by pointer
+This is pass by pointer, the pointer of b_1 will be passed to Func A, and with in Func A, no new variable b will be created, it will use the same reference of the b_1 of main function.
+``` c++
+    void A(int* b)
+   {
+     // process b;
+   }
+    
+    void main()
+   {
+      int b_1;
+      A(&b_1);
+   }
+```
