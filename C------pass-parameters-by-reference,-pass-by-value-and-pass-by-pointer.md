@@ -44,7 +44,7 @@ This is pass by reference, the reference of b_1 will be passed to Func A, and wi
     void main()
    {
       int b_1;
-      A(&&b_1);
+      A(b_1); //This code will still run, but the A func will not create new func on it. 
    }
 ```
 
