@@ -1,3 +1,18 @@
+I am trying to create a map of strings to functions. When it's a simple function, I've seen how to do this like so:
+```cpp
+typedef int (*GetIntFunction)(void);
+
+int get_temp()
+{
+  return 42;
+}
+
+map<string, GetIntFunction> get_integer_map { { "temp", &get_temp } };
+
+auto iter = get_integer_map.find("temp");
+int val = (*iter->second()();
+```
+
 The simplest approach to us old-fashioned types is to write a function:
 ``` cpp
 int call_it() {
