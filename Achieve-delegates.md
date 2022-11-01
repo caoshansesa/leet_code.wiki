@@ -74,3 +74,7 @@ int DoSomething(FunctionT func)
 [Share](https://stackoverflow.com/a/9568485)
 [Improve this answer](https://stackoverflow.com/posts/9568485/edit)
 Follow
+
+
+
+`https://stackoverflow.com/questions/9568150/what-is-a-c-delegate`
