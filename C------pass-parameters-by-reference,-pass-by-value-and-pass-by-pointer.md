@@ -1,3 +1,5 @@
+Not on passin vaules, we could use this on return values add int& A(&int B) is the same as int A(int B), the difference is the compiler will need to copy extra copies for int A(int B); 
+
 # Pass parameters to functions
 Here is a very interesting point for passing by reference, SO what is the difference if we pass by value, pass by reference and pass by pointer
 ``` cpp
