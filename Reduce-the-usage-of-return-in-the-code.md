@@ -1,0 +1,1 @@
+For every return, we need to do a house keeping to make sure all the allocated memories was freed and proper handled
