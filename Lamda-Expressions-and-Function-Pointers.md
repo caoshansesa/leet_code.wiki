@@ -25,3 +25,9 @@ std::for_each(vecter1.begin(), vecter1.end(), [] (int x) { std::cout << x <<endl
 
 std::for_each(vecter2.begin(), vecter2.end(), [] (std::string s) { std::cout << s <<endl; }
 ```
+
+Lamda Format
+
+```cpp
+      ["capture List"]("parameters"){ "Implementation"}
+```
