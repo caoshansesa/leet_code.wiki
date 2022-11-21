@@ -30,8 +30,10 @@ Lamda Format
 
 ```cpp
       ["capture List"]("parameters") -> return_type specifiers { "Implementation"}
-      // [] This defines the beginning of the lambda expression and is also the **capture list** that allows us to capture the context or the 
-      // closure in which the Lambda Expression executes. Depending on what we put in these square brackets, we can tell the compiler what 
+      // [] This defines the beginning of the lambda expression and is also the **capture list** 
+      // that allows us to capture the context or the 
+      // closure in which the Lambda Expression executes. 
+      // Depending on what we put in these square brackets, we can tell the compiler what 
       // elements we want to capture and whether by value or reference.
 
       // return_type:
