@@ -1,5 +1,5 @@
 ```cpp
-  #include <iostream>
+#include <iostream>
 #define CSBIMPL_MAX_FILE_LEN 128
 
 int strutil_strlen(const char *s, const int buff_size) {
