@@ -1,5 +1,20 @@
 **Function objects,** some variables are objects, but used as functions
 
+```cpp
+
+struct Square_Functor{
+    void operator()(int x) { std::cout << x * x < endl;}                                                                            
+};                                                                                                   
+int main()
+{   
+   Square_Functor square;
+   square(4);   // this is a function object. it is a object, but it was used as a function
+                // This will be what Lamda function will be created into                             
+}                             
+
+```
+
+
 The use of **lamda expression** is the compiler create un-named function objects from the lamda expression
 
 ```cpp
